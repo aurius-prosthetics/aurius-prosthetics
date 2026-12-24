@@ -10,7 +10,7 @@
   const pose = p => { let i = 0; while (i < keys.length - 2 && keys[i + 1][0] < p) i++; const a = keys[i], b = keys[i + 1], t = ease(clamp((p - a[0]) / (b[0] - a[0]))); return a.map((v, k) => v + (b[k] - v) * t); };
   const state = (p, now) => {
     const [, yaw, pitch, roll, size] = pose(p), wide = innerWidth > 820, sway = calm ? 0 : Math.sin(now * .55) * .07, s = { yaw: yaw + sway, pitch, roll, time: calm ? p * 3 : now };
-    s.x = wide ? .44 : 0; const short = !wide && innerHeight < 720; s.y = wide ? .02 : short ? .42 : .36; s.size = size * (wide ? .86 : short ? .44 : .56); if (wide && innerHeight > innerWidth * .8) s.size *= .8;
+    s.x = wide ? .44 : 0; const short = !wide && innerHeight < 720; s.y = wide ? .02 : short ? .42 : .38; s.size = size * (wide ? .86 : short ? .44 : .53); if (wide && innerHeight > innerWidth * .8) s.size *= .8;
     const cad = 1 - part(p, .3, .55); // the colored CAD facets it opens with
     s.facet = Math.max(cad, part(p, 2.3, 2.5) * (1 - part(p, 3.6, 3.78))); s.wire = Math.max(cad * .42, part(p, 1.3, 1.5) * .42 * (1 - part(p, 3.6, 3.78))); s.flat = Math.max(cad * .75, p > 1 ? .75 * (1 - part(p, 3.6, 3.8)) : 0);
     s.grid = Math.max(1 - part(p, .16, .5), part(p, 1.45, 2) * (1 - part(p, 2.5, 2.8))); s.shadow = Math.max(1 - part(p, .1, .3), part(p, 1.9, 2.2) * (1 - part(p, 2.4, 2.6)), part(p, 4.98, 5.1) * (1 - part(p, 5.66, 5.76)));

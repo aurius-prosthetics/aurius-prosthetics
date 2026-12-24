@@ -10,7 +10,6 @@
 - **Skin-like texture** and feel
 - **Excellent durability** for daily wear
 - **UV resistant** for long-term use
-- **Biocompatible** materials safe for skin contact
 
 #### Print Settings for TPE/TPU:
 - **Print Temperature:** 210-230°C
@@ -57,11 +56,11 @@
 
 ## Material Safety
 
-### Biocompatibility:
-- All recommended materials are **skin-safe**
-- **FDA approved** food-grade materials
-- **No toxic fumes** during normal printing
-- **Hypoallergenic** properties
+### Before wearing a print:
+- These are open-source prototypes. They are **not approved medical devices**, and the prints have not been tested for wearing on skin
+- For an ear that will be worn, choose a filament whose maker publishes **skin-contact test results** (look for ISO 10993), and check that the exact color is covered
+- Ask the manufacturer about medical use, and a clinician before wearing one, especially on sensitive or healing skin
+- Print in a ventilated room
 
 ### Cleaning & Maintenance:
 - **Wash with mild soap** and warm water
@@ -122,4 +121,4 @@
 
 ---
 
-**Need Help?** Contact us at [aurius.king@gmail.com](mailto:aurius.king@gmail.com) or visit [aurius.tw](https://aurius.tw)
+**Need Help?** Contact us at [aurius.king@gmail.com](mailto:aurius.king@gmail.com) or visit [our website](https://aurius-prosthetics.github.io/aurius-prosthetics/)

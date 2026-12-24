@@ -127,7 +127,7 @@ This guide walks you through the three main attachment methods for your open-sou
 
 ### Contact Information:
 - **Email:** [aurius.king@gmail.com](mailto:aurius.king@gmail.com)
-- **Website:** [aurius.tw](https://aurius.tw)
+- **Website:** [aurius-prosthetics.github.io](https://aurius-prosthetics.github.io/aurius-prosthetics/)
 - **Emergency fitting issues:** Consult medical professional immediately
 
 ---

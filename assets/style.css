@@ -45,6 +45,7 @@ table{width:100%;border-collapse:collapse;margin-top:40px;font-variant-numeric:t
 footer{margin-top:var(--gap);padding:34px var(--pad) max(34px,env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px 32px;color:var(--mute)}footer p{margin-right:auto}footer a{padding:4px 0}
 .rise{opacity:1}.js .rise{opacity:0;translate:0 34px;transition:opacity .7s,translate .9s cubic-bezier(.2,.7,.2,1)}.js .rise.in{opacity:1;translate:0 0}
 @media(max-width:820px){
+ .who div{display:block}.who dd{text-align:left}
  body{font-size:16.5px}.bar .logo img{height:38px}.bar button{display:block;position:relative;z-index:2}
  .js .bar nav{position:fixed;inset:0;z-index:1;background:var(--bg);flex-direction:column;justify-content:center;gap:4px;padding:0 var(--pad);font-size:38px;letter-spacing:-.03em;visibility:hidden;opacity:0;transition:opacity .2s,visibility 0s .2s}.bar.open nav{visibility:visible!important;opacity:1!important;transition:opacity .2s!important}.bar.open{position:fixed}.bar nav a{align-self:flex-start;background-position:0 calc(100% - 8px)}
  html:not(.js) .bar{flex-wrap:wrap}html:not(.js) .bar button{display:none}
