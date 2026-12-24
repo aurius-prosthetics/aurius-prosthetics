@@ -14,17 +14,28 @@
 <header class="bar"><a class="logo" href="./"><img src="assets/logo.png" width="462" height="160" alt="Aurius Prosthetics, home"></a><button type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="work.html">Work</a><a href="process.html" aria-current=page>Process</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="https://github.com/aurius-prosthetics/aurius-prosthetics">GitHub</a></nav></header>
 <main id="main">
 <div class="top"><h1>How an ear gets made.</h1><p class="lead">A phone, CAD software and a home 3D printer. Here is each step, including the parts that went wrong.</p></div>
-<section class="step"><div class="pic rise"><img src="assets/lidar.jpg" width="708" height="840" loading="lazy" alt="LiDAR scan of an ear inside a cropping box"></div><div class="rise"><h2>Scan</h2><p class=lead>Polycam uses a phone’s LiDAR sensor to capture an ear in 3D. The scan is cropped until only the ear is left, then exported as an STL file.</p></div></section>
-<section class="step"><div class="pic rise"><img src="assets/fusion-facets.jpg" width="1400" height="1048" loading="lazy" alt="Ear mesh in Fusion 360 with colored triangles"></div><div class="rise"><h2>Repair and design</h2><p class=lead>Scans have holes. They are patched in Fusion 360 or MeshMixer, given a solid base, and reshaped until the edges look right.</p></div></section>
-<section class="step"><div class="pic rise"><video src="assets/printing.mp4" poster="assets/printing.jpg" width="720" height="792" muted loop playsinline controls preload="none" aria-label="Timelapse of an ear being printed"></video></div><div class="rise"><h2>Print</h2><p class=lead>The file goes to Bambu Studio and then a Bambu Lab A1, loaded with Filaflex 82A. It bends like soft rubber, which makes it feel right and makes it hard to print.</p></div></section>
-<section class="step"><div class="pic rise"><img src="assets/print.jpg" width="1000" height="1332" loading="lazy" alt="Finished skin-tone ear print"></div><div class="rise"><h2>Attach</h2><p class=lead>The guide covers magnets set around the base, matched to a counterpart on the wearer’s side. Anything that touches skin should be checked with a doctor first.</p></div></section>
-
-<section class="sec"><h2 class="rise">What went wrong, and what fixed it.</h2><table class="rise"><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody>
-<tr><th>Tiny holes everywhere</th><td>Slowed the printer from about 30 to 20 mm a second, and raised the flow ratio to 1.2 so more filament fills the gaps.</td></tr>
-<tr><th>Rough, stringy surface</th><td>Dropped the nozzle to 220 °C.</td></tr>
-<tr><th>Thin outer layers</th><td>Widened lines to 0.45 mm, with 0.5 mm for the top and bottom.</td></tr>
-<tr><th>Prints stuck to the plate</th><td>Let the plate cool to room temperature, then eased the ear off with a thin razor.</td></tr>
-<tr><th>Clogged filament feeder</th><td>Skipped the automatic feeder and fed the soft filament from an outside spool.</td></tr></tbody></table></section>
+<section class="flow">
+<div class="screen"><div class="frame">
+<div class="m" style="background:#f6f4f3"><img class="fit" src="assets/lidar.jpg" width="708" height="840" alt="LiDAR scan of an ear inside a cropping box"></div>
+<div class="m"><img class="fit" src="assets/fusion-facets.jpg" width="1400" height="1048" alt="Ear mesh in Fusion 360 with colored triangles"></div>
+<div class="m"><video src="assets/printing.mp4" poster="assets/printing.jpg" width="720" height="792" muted loop playsinline preload="none" aria-label="Timelapse of an ear being printed"></video></div>
+<div class="m"><img src="assets/print.jpg" width="1000" height="1332" alt="Finished skin-tone ear print"></div>
+</div></div>
+<div class="steps">
+<div class="st"><h2>Scan</h2><p class="lead">Polycam turns a phone’s LiDAR sensor into a 3D scanner. The scan is trimmed until only the ear is left, then exported.</p><dl class="facts"><div><dt>App</dt><dd>Polycam</dd></div><div><dt>Sensor</dt><dd>Phone LiDAR</dd></div><div><dt>Leaves as</dt><dd>STL file</dd></div></dl></div>
+<div class="st"><h2>Repair and design</h2><p class="lead">Scans come out with holes. They get patched, given a solid base, and reshaped until the edges look right.</p><dl class="facts"><div><dt>Software</dt><dd>Fusion 360, MeshMixer</dd></div><div><dt>Fixes</dt><dd>Holes, edges, base</dd></div><div><dt>Leaves as</dt><dd>3MF file</dd></div></dl></div>
+<div class="st"><h2>Print</h2><p class="lead">The ear is sliced in Bambu Studio and printed in Filaflex 82A. It’s soft like a real ear, which is also what makes it hard to print.</p><dl class="facts"><div><dt>Printer</dt><dd>Bambu Lab A1</dd></div><div><dt>Filament</dt><dd>Filaflex 82A</dd></div><div><dt>Speed</dt><dd>About 20 mm a second</dd></div></dl></div>
+<div class="st"><h2>Finish and attach</h2><p class="lead">Rough edges are sanded and the print is washed. The assembly guide then sets magnets around the base, matched to a counterpart on the wearer’s side.</p><dl class="facts"><div><dt>Finish</dt><dd>Sand, then wash</dd></div><div><dt>Attach</dt><dd>Magnets</dd></div><div><dt>First</dt><dd>Ask a clinician</dd></div></dl></div>
+</div>
+</section>
+<section class="sec"><div class="rise"><h2>The first prints were full of holes.</h2><p class="lead" style="margin-top:22px">Soft filament shrinks, strings and clogs. These are the changes that made the next ones better.</p></div><dl class="tune">
+<div class="rise"><dt>Speed</dt><dd><b><s aria-label="from 30">30</s> 20 mm/s</b><p>Printing slower made the biggest difference to quality.</p></dd></div>
+<div class="rise"><dt>Nozzle</dt><dd><b>220 °C</b><p>A cooler nozzle left a smoother surface.</p></dd></div>
+<div class="rise"><dt>Flow ratio</dt><dd><b>1.2</b><p>Pushing out more filament fills the small gaps left when it shrinks.</p></dd></div>
+<div class="rise"><dt>Line width</dt><dd><b>0.45 mm</b><p>Wider lines, with 0.5 mm on the top and bottom layers for a fuller finish.</p></dd></div>
+<div class="rise"><dt>Print bed</dt><dd><b>Cool first</b><p>Soft filament grips the plate. Wait for room temperature, then ease the ear off with a thin razor.</p></dd></div>
+<div class="rise"><dt>Feeding</dt><dd><b>Outside spool</b><p>It clogs in the automatic feeder, so it runs straight from a spool.</p></dd></div>
+</dl></section>
 <section class="sec two"><div class="rise"><h2>Choosing a filament.</h2></div><div class="rise"><p class="lead">These prototypes were printed in Recreus Filaflex 82A because it is soft. The process works with other flexible filaments too.</p><p class="lead">Aurius ears are prototypes, not approved medical devices. To make one for wearing, pick a filament whose maker publishes skin-contact test results, and ask a clinician first.</p></div></section>
 <section class="sec"><h2 class="rise">Make one yourself.</h2><p class="lead rise" style="margin-top:20px">Everything is free to download, change and share.</p><ul class="files rise">
 <li><a href="work.html">The three ear models<span>.3mf files</span></a></li>
@@ -34,6 +45,6 @@
 <li><a href="https://github.com/aurius-prosthetics/aurius-prosthetics/tree/main/models/PrintPreset">Bambu Studio presets<span>For Filaflex 82A</span></a></li></ul></section>
 </main>
 <footer><p>Aurius Prosthetics. Free and open source, MIT license.</p><a href="mailto:aurius.king@gmail.com">Email</a><a href="https://github.com/aurius-prosthetics/aurius-prosthetics">GitHub</a><a href="https://www.linkedin.com/company/aurius-prosthetics/">LinkedIn</a></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js"></script><script src="assets/process.js"></script>
 </body>
 </html>
