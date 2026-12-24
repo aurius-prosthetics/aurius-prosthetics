@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Process: scan, design, print, Aurius Prosthetics</title>
+<meta name="description" content="How an Aurius ear is made: LiDAR scan, mesh repair in Fusion 360, and slow printing in TPU. Includes settings and what went wrong.">
+<link rel="canonical" href="https://aurius-prosthetics.github.io/aurius-prosthetics/process.html"><meta name="theme-color" content="#f4f5f6"><link rel="icon" href="favicon.png">
+<meta property="og:title" content="Process: scan, design, print, Aurius Prosthetics"><meta property="og:description" content="How an Aurius ear is made: LiDAR scan, mesh repair in Fusion 360, and slow printing in TPU. Includes settings and what went wrong."><meta property="og:image" content="https://aurius-prosthetics.github.io/aurius-prosthetics/assets/share.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="logo" href="./"><img src="assets/logo.png" width="462" height="160" alt="Aurius Prosthetics, home"></a><button type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="work.html">Work</a><a href="process.html" aria-current=page>Process</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+<main id="main">
+<div class="top"><h1>How an ear gets made.</h1><p class="lead">A phone, CAD software and a home 3D printer. Here is each step, including the parts that went wrong.</p></div>
+<section class="step"><div class="pic rise"><img src="assets/lidar.jpg" width="708" height="840" loading="lazy" alt="LiDAR scan of an ear inside a cropping box"></div><div class="rise"><h2>Scan</h2><p class=lead>Polycam uses a phone’s LiDAR sensor to capture an ear in 3D. The scan is cropped until only the ear is left, then exported as an STL file.</p></div></section>
+<section class="step"><div class="pic rise"><img src="assets/fusion-facets.jpg" width="1400" height="1048" loading="lazy" alt="Ear mesh in Fusion 360 with colored triangles"></div><div class="rise"><h2>Repair and design</h2><p class=lead>Scans have holes. They are patched in Fusion 360 or MeshMixer, given a solid base, and reshaped until the edges look right.</p></div></section>
+<section class="step"><div class="pic rise"><video src="assets/printing.mp4" poster="assets/printing.jpg" width="720" height="792" muted loop playsinline controls preload="none" aria-label="Timelapse of an ear being printed"></video></div><div class="rise"><h2>Print</h2><p class=lead>The file goes to Bambu Studio and then a Bambu Lab A1, loaded with Filaflex 82A. It bends like soft rubber, which makes it feel right and makes it hard to print.</p></div></section>
+<section class="step"><div class="pic rise"><img src="assets/print.jpg" width="1000" height="1332" loading="lazy" alt="Finished skin-tone ear print"></div><div class="rise"><h2>Attach</h2><p class=lead>The guide covers magnets set around the base, matched to a counterpart on the wearer’s side. Anything that touches skin should be checked with a doctor first.</p></div></section>
+
+<section class="sec"><h2 class="rise">What went wrong, and what fixed it.</h2><table class="rise"><thead><tr><th>Problem</th><th>Fix</th></tr></thead><tbody>
+<tr><th>Tiny holes everywhere</th><td>Slowed the printer from about 30 to 20 mm a second, and raised the flow ratio to 1.2 so more filament fills the gaps.</td></tr>
+<tr><th>Rough, stringy surface</th><td>Dropped the nozzle to 220 °C.</td></tr>
+<tr><th>Thin outer layers</th><td>Widened lines to 0.45 mm, with 0.5 mm for the top and bottom.</td></tr>
+<tr><th>Prints stuck to the plate</th><td>Let the plate cool to room temperature, then eased the ear off with a thin razor.</td></tr>
+<tr><th>Clogged filament feeder</th><td>Skipped the automatic feeder and fed the soft filament from an outside spool.</td></tr></tbody></table></section>
+<section class="sec"><h2 class="rise">Make one yourself.</h2><p class="lead rise" style="margin-top:20px">Everything is free to download, change and share.</p><ul class="files rise">
+<li><a href="work.html">The three ear models<span>.3mf files</span></a></li>
+<li><a href="https://github.com/aurius-prosthetics/aurius-prosthetics/blob/main/HowToPrint.md">Printing guide<span>Files, presets and speeds</span></a></li>
+<li><a href="https://github.com/aurius-prosthetics/aurius-prosthetics/blob/main/assembly-guide.md">Assembly guide<span>Attaching, fitting and care</span></a></li>
+<li><a href="https://github.com/aurius-prosthetics/aurius-prosthetics/blob/main/material-specs.md">Materials<span>Filaments and temperatures</span></a></li>
+<li><a href="https://github.com/aurius-prosthetics/aurius-prosthetics/tree/main/models/PrintPreset">Bambu Studio presets<span>For Filaflex 82A</span></a></li></ul></section>
+</main>
+<footer><p>Aurius Prosthetics. Free and open source, MIT license.</p><a href="mailto:aurius.king@gmail.com">Email</a><a href="https://github.com/aurius-prosthetics/aurius-prosthetics">GitHub</a><a href="https://www.linkedin.com/company/aurius-prosthetics/">LinkedIn</a></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
